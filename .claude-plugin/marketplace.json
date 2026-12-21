@@ -1,6 +1,9 @@
 {
   "name": "kubabureau",
-  "owner": { "name": "Boho Kuba", "email": "bureau@kuba.house" },
+  "owner": {
+    "name": "Boho Kuba",
+    "email": "bureau@kuba.house"
+  },
   "metadata": {
     "description": "Claude Code plugins by Kuba Bureau."
   },
@@ -11,7 +14,8 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/kubabureau/sodan.git",
-        "path": "plugin"
+        "path": "plugin",
+        "ref": "main"
       },
       "homepage": "https://github.com/kubabureau/sodan",
       "license": "MIT"
