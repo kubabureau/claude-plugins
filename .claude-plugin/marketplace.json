@@ -1,0 +1,20 @@
+{
+  "name": "kubabureau",
+  "owner": { "name": "Boho Kuba", "email": "bureau@kuba.house" },
+  "metadata": {
+    "description": "Claude Code plugins by Kuba Bureau."
+  },
+  "plugins": [
+    {
+      "name": "sodan",
+      "description": "A personal AI advisor: keeps a journal of your decisions in your own kbdd bases and reads them before it advises.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kubabureau/sodan.git",
+        "path": "plugin"
+      },
+      "homepage": "https://github.com/kubabureau/sodan",
+      "license": "MIT"
+    }
+  ]
+}
