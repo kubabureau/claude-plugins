@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "sodan",
-      "description": "A personal AI advisor: keeps a journal of your decisions in your own kbdd bases and reads them before it advises.",
+      "description": "An advisor for work with Claude Code: rules for every session, a journal of your decisions in kbdd bases, a first-day interview, and review panels.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/kubabureau/sodan.git",
