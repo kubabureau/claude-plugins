@@ -1,4 +1,4 @@
-# Claude Code plugins by Kuba Bureau
+# Claude Code plugins by kubabureau
 
 This repository is a plugin marketplace for Claude Code. It holds no plugin code itself: each plugin lives in its own repository and has its own releases, and this file only lists them.
 
